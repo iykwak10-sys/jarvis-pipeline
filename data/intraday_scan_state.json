@@ -1,21 +1,9 @@
 {
   "date": "2026-12-01",
-  "scan_time": "13:30",
-  "scan_label": "13:30",
+  "scan_time": "15:00",
+  "scan_label": "15:00",
   "is_initial": false,
   "stocks": {
-    "402340": {
-      "name": "SK스퀘어",
-      "score": 7,
-      "passed": [
-        "거래대금",
-        "등락률",
-        "시총필터",
-        "장중강도",
-        "RSI적정"
-      ],
-      "is_portfolio": false
-    },
     "010140": {
       "name": "삼성중공업",
       "score": 7,
@@ -23,30 +11,6 @@
         "거래대금",
         "등락률",
         "시총필터",
-        "장중강도",
-        "RSI적정"
-      ],
-      "is_portfolio": false
-    },
-    "353200": {
-      "name": "대덕전자",
-      "score": 7,
-      "passed": [
-        "거래대금",
-        "등락률",
-        "시총필터",
-        "장중강도",
-        "RSI적정"
-      ],
-      "is_portfolio": false
-    },
-    "471800": {
-      "name": "에이엘로봇",
-      "score": 7,
-      "passed": [
-        "거래대금",
-        "등락률",
-        "거래량급증",
         "장중강도",
         "RSI적정"
       ],
@@ -86,6 +50,28 @@
       ],
       "is_portfolio": false
     },
+    "353200": {
+      "name": "대덕전자",
+      "score": 6,
+      "passed": [
+        "거래대금",
+        "등락률",
+        "시총필터",
+        "RSI적정"
+      ],
+      "is_portfolio": false
+    },
+    "298040": {
+      "name": "효성중공업",
+      "score": 6,
+      "passed": [
+        "거래대금",
+        "등락률",
+        "시총필터",
+        "RSI적정"
+      ],
+      "is_portfolio": false
+    },
     "062040": {
       "name": "산일전기",
       "score": 6,
@@ -98,20 +84,19 @@
       ],
       "is_portfolio": false
     },
-    "126340": {
-      "name": "비나텍",
+    "471800": {
+      "name": "에이엘로봇",
       "score": 6,
       "passed": [
+        "거래대금",
         "등락률",
         "거래량급증",
-        "시총필터",
-        "장중강도",
         "RSI적정"
       ],
       "is_portfolio": false
     },
-    "009150": {
-      "name": "삼성전기",
+    "034020": {
+      "name": "두산에너빌리티",
       "score": 5,
       "passed": [
         "거래대금",
@@ -121,24 +106,13 @@
       ],
       "is_portfolio": true
     },
-    "103590": {
-      "name": "일진전기",
-      "score": 5,
-      "passed": [
-        "등락률",
-        "시총필터",
-        "장중강도",
-        "RSI적정"
-      ],
-      "is_portfolio": true
-    },
-    "005935": {
-      "name": "삼성전자우",
+    "068270": {
+      "name": "셀트리온",
       "score": 5,
       "passed": [
         "거래대금",
         "시총필터",
-        "장중강도",
+        "신고가근접",
         "RSI적정"
       ],
       "is_portfolio": false
@@ -165,6 +139,17 @@
       ],
       "is_portfolio": false
     },
+    "032830": {
+      "name": "삼성생명",
+      "score": 5,
+      "passed": [
+        "등락률",
+        "시총필터",
+        "장중강도",
+        "RSI적정"
+      ],
+      "is_portfolio": false
+    },
     "356680": {
       "name": "엑스게이트",
       "score": 5,
@@ -172,6 +157,17 @@
         "거래대금",
         "등락률",
         "시총필터"
+      ],
+      "is_portfolio": false
+    },
+    "126340": {
+      "name": "비나텍",
+      "score": 5,
+      "passed": [
+        "등락률",
+        "거래량급증",
+        "시총필터",
+        "RSI적정"
       ],
       "is_portfolio": false
     },
