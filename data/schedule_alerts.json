@@ -1,1 +1,24 @@
-[]
+[
+  {
+    "summary": "아산음봉소동점 점주 인터뷰",
+    "location": "충남 아산시 음봉면 소동리 258-4",
+    "description": "신규점 추진 점주 인터뷰 — 아산음봉소동점 약식상권도 기준 (PP 26070421, 영업 4팀, SP 박용보, 추진형태 P2, 25평, 영업시간 19H)",
+    "start_dt": "2026-12-04T14:00:00+09:00",
+    "alert_dt": "2026-12-04T12:35:00+09:00",
+    "travel_minutes": 55,
+    "travel_mode": "자동차",
+    "travel_options": {
+      "자동차": 55
+    },
+    "origin_lat": 36.4761412736415,
+    "origin_lng": 127.251951200134,
+    "dest_lat": 36.8657311038558,
+    "dest_lng": 127.045605740012,
+    "location_is_default": true,
+    "planned_at": "2026-12-04T12:11:13.492950+09:00",
+    "event_id": "sgei1596h28ved1m7j7t8vno50",
+    "sent": false,
+    "return_home_minutes": 55,
+    "return_home_mode": "자동차"
+  }
+]
