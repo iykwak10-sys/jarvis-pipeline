@@ -17,8 +17,9 @@
     "location_is_default": true,
     "planned_at": "2026-12-04T12:11:13.492950+09:00",
     "event_id": "sgei1596h28ved1m7j7t8vno50",
-    "sent": false,
+    "sent": true,
     "return_home_minutes": 55,
-    "return_home_mode": "자동차"
+    "return_home_mode": "자동차",
+    "sent_at": "2026-12-04T12:35:16.751053"
   }
 ]
