@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
-  "scan_time": "13:30",
-  "scan_label": "13:30",
+  "scan_time": "15:00",
+  "scan_label": "15:00",
   "is_initial": false,
   "stocks": {
     "356680": {
@@ -15,14 +15,14 @@
       ],
       "is_portfolio": false
     },
-    "271160": {
-      "name": "하나에어로",
+    "054920": {
+      "name": "한컴위드",
       "score": 6,
       "passed": [
         "거래대금",
         "등락률",
-        "장중강도",
-        "RSI적정"
+        "거래량급증",
+        "장중강도"
       ],
       "is_portfolio": false
     },
@@ -37,8 +37,41 @@
       ],
       "is_portfolio": true
     },
+    "005930": {
+      "name": "삼성전자",
+      "score": 5,
+      "passed": [
+        "거래대금",
+        "거래량급증",
+        "시총필터",
+        "RSI적정"
+      ],
+      "is_portfolio": true
+    },
+    "005935": {
+      "name": "삼성전자우",
+      "score": 5,
+      "passed": [
+        "거래대금",
+        "거래량급증",
+        "시총필터",
+        "RSI적정"
+      ],
+      "is_portfolio": false
+    },
     "018260": {
       "name": "삼성에스디에스",
+      "score": 5,
+      "passed": [
+        "거래대금",
+        "거래량급증",
+        "시총필터",
+        "RSI적정"
+      ],
+      "is_portfolio": false
+    },
+    "005380": {
+      "name": "현대차",
       "score": 5,
       "passed": [
         "거래대금",
@@ -55,6 +88,28 @@
         "거래대금",
         "거래량급증",
         "시총필터",
+        "RSI적정"
+      ],
+      "is_portfolio": false
+    },
+    "034730": {
+      "name": "SK",
+      "score": 5,
+      "passed": [
+        "거래대금",
+        "거래량급증",
+        "시총필터",
+        "RSI적정"
+      ],
+      "is_portfolio": false
+    },
+    "068270": {
+      "name": "셀트리온",
+      "score": 5,
+      "passed": [
+        "거래대금",
+        "시총필터",
+        "신고가근접",
         "RSI적정"
       ],
       "is_portfolio": false
@@ -80,22 +135,31 @@
       ],
       "is_portfolio": false
     },
-    "089970": {
-      "name": "브이엠",
+    "271160": {
+      "name": "하나에어로",
       "score": 5,
       "passed": [
+        "거래대금",
         "등락률",
-        "거래량급증",
-        "시총필터",
         "RSI적정"
       ],
       "is_portfolio": false
     },
-    "092870": {
-      "name": "엑시콘",
+    "203650": {
+      "name": "드림시큐리티",
       "score": 5,
       "passed": [
+        "거래대금",
         "등락률",
+        "시총필터"
+      ],
+      "is_portfolio": false
+    },
+    "108490": {
+      "name": "로보티즈",
+      "score": 5,
+      "passed": [
+        "거래대금",
         "거래량급증",
         "시총필터",
         "RSI적정"
