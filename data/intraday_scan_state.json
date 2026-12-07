@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
-  "scan_time": "10:30",
-  "scan_label": "10:30",
+  "scan_time": "13:31",
+  "scan_label": "13:30",
   "is_initial": false,
   "stocks": {
     "053300": {
@@ -18,66 +18,89 @@
       ],
       "is_portfolio": false
     },
-    "064400": {
-      "name": "LG씨엔에스",
-      "score": 7,
-      "passed": [
-        "거래대금",
-        "등락률",
-        "시총필터",
-        "장중강도",
-        "RSI적정"
-      ],
-      "is_portfolio": false
-    },
-    "018260": {
-      "name": "삼성에스디에스",
-      "score": 7,
-      "passed": [
-        "거래대금",
-        "등락률",
-        "시총필터",
-        "장중강도",
-        "RSI적정"
-      ],
-      "is_portfolio": false
-    },
     "263860": {
       "name": "지니언스",
-      "score": 7,
+      "score": 8,
       "passed": [
         "거래대금",
         "등락률",
         "시총필터",
         "장중강도",
-        "신고가근접"
+        "신고가근접",
+        "신고가돌파"
       ],
       "is_portfolio": false
     },
     "356680": {
       "name": "엑스게이트",
-      "score": 6,
+      "score": 7,
       "passed": [
         "거래대금",
         "등락률",
         "시총필터",
+        "장중강도",
         "신고가근접"
       ],
       "is_portfolio": false
     },
     "053800": {
       "name": "안랩",
+      "score": 7,
+      "passed": [
+        "거래대금",
+        "등락률",
+        "시총필터",
+        "장중강도",
+        "신고가근접"
+      ],
+      "is_portfolio": false
+    },
+    "018260": {
+      "name": "삼성에스디에스",
       "score": 6,
       "passed": [
         "거래대금",
         "등락률",
         "시총필터",
-        "신고가근접"
+        "RSI적정"
       ],
       "is_portfolio": false
     },
     "158430": {
       "name": "아톤",
+      "score": 6,
+      "passed": [
+        "거래대금",
+        "등락률",
+        "거래량급증",
+        "장중강도"
+      ],
+      "is_portfolio": false
+    },
+    "456010": {
+      "name": "아이씨티케이",
+      "score": 6,
+      "passed": [
+        "거래대금",
+        "등락률",
+        "시총필터",
+        "장중강도"
+      ],
+      "is_portfolio": false
+    },
+    "078930": {
+      "name": "GS",
+      "score": 5,
+      "passed": [
+        "등락률",
+        "시총필터",
+        "장중강도",
+        "RSI적정"
+      ],
+      "is_portfolio": false
+    },
+    "054920": {
+      "name": "한컴위드",
       "score": 5,
       "passed": [
         "거래대금",
@@ -92,6 +115,28 @@
       "passed": [
         "등락률",
         "거래량급증",
+        "장중강도",
+        "신고가근접"
+      ],
+      "is_portfolio": false
+    },
+    "010170": {
+      "name": "대한광통신",
+      "score": 5,
+      "passed": [
+        "등락률",
+        "시총필터",
+        "장중강도",
+        "RSI적정"
+      ],
+      "is_portfolio": false
+    },
+    "042510": {
+      "name": "라온시큐어",
+      "score": 5,
+      "passed": [
+        "등락률",
+        "시총필터",
         "장중강도",
         "신고가근접"
       ],
