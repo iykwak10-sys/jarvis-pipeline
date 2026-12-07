@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
-  "scan_time": "13:31",
-  "scan_label": "13:30",
+  "scan_time": "15:01",
+  "scan_label": "15:00",
   "is_initial": false,
   "stocks": {
     "053300": {
@@ -31,8 +31,8 @@
       ],
       "is_portfolio": false
     },
-    "356680": {
-      "name": "엑스게이트",
+    "053800": {
+      "name": "안랩",
       "score": 7,
       "passed": [
         "거래대금",
@@ -43,13 +43,25 @@
       ],
       "is_portfolio": false
     },
-    "053800": {
-      "name": "안랩",
+    "443670": {
+      "name": "에스피소프트",
       "score": 7,
       "passed": [
         "거래대금",
         "등락률",
-        "시총필터",
+        "거래량급증",
+        "장중강도",
+        "신고가근접"
+      ],
+      "is_portfolio": false
+    },
+    "041460": {
+      "name": "한국전자인증",
+      "score": 7,
+      "passed": [
+        "거래대금",
+        "등락률",
+        "거래량급증",
         "장중강도",
         "신고가근접"
       ],
@@ -63,6 +75,28 @@
         "등락률",
         "시총필터",
         "RSI적정"
+      ],
+      "is_portfolio": false
+    },
+    "034730": {
+      "name": "SK",
+      "score": 6,
+      "passed": [
+        "거래대금",
+        "등락률",
+        "시총필터",
+        "RSI적정"
+      ],
+      "is_portfolio": false
+    },
+    "054920": {
+      "name": "한컴위드",
+      "score": 6,
+      "passed": [
+        "거래대금",
+        "등락률",
+        "거래량급증",
+        "장중강도"
       ],
       "is_portfolio": false
     },
@@ -88,33 +122,56 @@
       ],
       "is_portfolio": false
     },
+    "028050": {
+      "name": "삼성E&A",
+      "score": 5,
+      "passed": [
+        "거래대금",
+        "시총필터",
+        "신고가근접",
+        "RSI적정"
+      ],
+      "is_portfolio": true
+    },
     "078930": {
       "name": "GS",
       "score": 5,
       "passed": [
         "등락률",
+        "거래량급증",
         "시총필터",
-        "장중강도",
         "RSI적정"
       ],
       "is_portfolio": false
     },
-    "054920": {
-      "name": "한컴위드",
-      "score": 5,
-      "passed": [
-        "거래대금",
-        "등락률",
-        "장중강도"
-      ],
-      "is_portfolio": false
-    },
-    "041460": {
-      "name": "한국전자인증",
+    "010130": {
+      "name": "고려아연",
       "score": 5,
       "passed": [
         "등락률",
         "거래량급증",
+        "시총필터",
+        "장중강도"
+      ],
+      "is_portfolio": false
+    },
+    "267250": {
+      "name": "HD현대",
+      "score": 5,
+      "passed": [
+        "등락률",
+        "거래량급증",
+        "시총필터",
+        "장중강도"
+      ],
+      "is_portfolio": false
+    },
+    "042510": {
+      "name": "라온시큐어",
+      "score": 5,
+      "passed": [
+        "등락률",
+        "시총필터",
         "장중강도",
         "신고가근접"
       ],
@@ -128,17 +185,6 @@
         "시총필터",
         "장중강도",
         "RSI적정"
-      ],
-      "is_portfolio": false
-    },
-    "042510": {
-      "name": "라온시큐어",
-      "score": 5,
-      "passed": [
-        "등락률",
-        "시총필터",
-        "장중강도",
-        "신고가근접"
       ],
       "is_portfolio": false
     }
