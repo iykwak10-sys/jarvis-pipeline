@@ -17,7 +17,8 @@
     "location_is_default": true,
     "planned_at": "2026-12-09T15:06:00.684182+09:00",
     "event_id": "bfa3e419275c4ad0fd3fff5d8333bc03ea2bdbf386edc240b32d441fe0e5dbe2@group.calendar.google.com:882k6aud239anli9i5qss37uf8",
-    "sent": false
+    "sent": true,
+    "sent_at": "2026-12-09T16:19:17.511014"
   },
   {
     "summary": "연세올바른치과 스케일링",
