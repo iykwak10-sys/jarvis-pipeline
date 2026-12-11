@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
-  "scan_time": "10:30",
-  "scan_label": "10:30",
+  "scan_time": "13:30",
+  "scan_label": "13:30",
   "is_initial": false,
   "stocks": {
     "0091L0": {
@@ -17,18 +17,31 @@
       ],
       "is_portfolio": false
     },
-    "125490": {
-      "name": "한라캐스트",
-      "score": 5,
+    "0035S0": {
+      "name": "빅웨이브로보틱스",
+      "score": 7,
       "passed": [
         "거래대금",
         "등락률",
-        "시총필터"
+        "거래량급증",
+        "시총필터",
+        "RSI적정"
       ],
       "is_portfolio": false
     },
-    "0035S0": {
-      "name": "빅웨이브로보틱스",
+    "448900": {
+      "name": "한국피아이엠",
+      "score": 6,
+      "passed": [
+        "거래대금",
+        "등락률",
+        "시총필터",
+        "장중강도"
+      ],
+      "is_portfolio": false
+    },
+    "218410": {
+      "name": "RFHIC",
       "score": 5,
       "passed": [
         "등락률",
