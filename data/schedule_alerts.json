@@ -1,28 +1,5 @@
 [
   {
-    "summary": "연세올바른치과 스케일링",
-    "location": "세종특별자치시 다정중앙로 58 (다정동) 3층 302·303호",
-    "description": "2026년 연 1회 건강보험 스케일링 예약 (전화: 044-862-2622)",
-    "start_dt": "2026-12-09T18:00:00+09:00",
-    "alert_dt": "2026-12-09T17:20:00+09:00",
-    "travel_minutes": 10,
-    "travel_mode": "자동차",
-    "travel_options": {
-      "자동차": 10
-    },
-    "origin_lat": 36.4761412736415,
-    "origin_lng": 127.251951200134,
-    "dest_lat": 36.4956250706463,
-    "dest_lng": 127.249227468105,
-    "location_is_default": true,
-    "planned_at": "2026-12-09T16:06:31.753426+09:00",
-    "event_id": "up4bdcltr2qnv0pcet6thuol90",
-    "sent": true,
-    "return_home_minutes": 10,
-    "return_home_mode": "자동차",
-    "sent_at": "2026-12-09T17:20:10.007017"
-  },
-  {
     "summary": "2027년 경영전략회의",
     "location": "그랜드힐컨벤션 2F 사브리나홀, 서울 강남구 역삼로 607 (삼성역 2번 출구 569m)",
     "description": "전사 경영전략 공유를 통한 2027년 업무 방향성 제시 및 목표의식 고취\n참석 123명(임원, 지역부장/이익팀장 및 계열사 임원)\n행사 시작 10분 전 자리 착석",
