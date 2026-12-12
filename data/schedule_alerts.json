@@ -1,26 +1,5 @@
 [
   {
-    "summary": "마이헤어",
-    "location": "세종특별자치시 마음로 78, 스마트큐브2 2층 209호",
-    "description": "",
-    "start_dt": "2026-12-09T17:00:00+09:00",
-    "alert_dt": "2026-12-09T16:19:00+09:00",
-    "travel_minutes": 11,
-    "travel_mode": "자동차",
-    "travel_options": {
-      "자동차": 11
-    },
-    "origin_lat": 36.4761412736415,
-    "origin_lng": 127.251951200134,
-    "dest_lat": 36.5055364428392,
-    "dest_lng": 127.233728613656,
-    "location_is_default": true,
-    "planned_at": "2026-12-09T15:06:00.684182+09:00",
-    "event_id": "bfa3e419275c4ad0fd3fff5d8333bc03ea2bdbf386edc240b32d441fe0e5dbe2@group.calendar.google.com:882k6aud239anli9i5qss37uf8",
-    "sent": true,
-    "sent_at": "2026-12-09T16:19:17.511014"
-  },
-  {
     "summary": "연세올바른치과 스케일링",
     "location": "세종특별자치시 다정중앙로 58 (다정동) 3층 302·303호",
     "description": "2026년 연 1회 건강보험 스케일링 예약 (전화: 044-862-2622)",
