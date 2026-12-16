@@ -1,1 +1,24 @@
-[]
+[
+  {
+    "summary": "연세올바른치과 예약",
+    "location": "세종특별자치시 다정중앙로 58 (다정동) 3층 302·303호",
+    "description": "전화: 044-862-2622",
+    "start_dt": "2026-12-16T17:30:00+09:00",
+    "alert_dt": "2026-12-16T16:51:00+09:00",
+    "travel_minutes": 9,
+    "travel_mode": "자동차",
+    "travel_options": {
+      "자동차": 9
+    },
+    "origin_lat": 36.4761412736415,
+    "origin_lng": 127.251951200134,
+    "dest_lat": 36.4956250706463,
+    "dest_lng": 127.249227468105,
+    "location_is_default": true,
+    "planned_at": "2026-12-16T15:36:33.371762+09:00",
+    "event_id": "3pflcpkk8nfqf9ve9ufbl400f0",
+    "sent": false,
+    "return_home_minutes": 10,
+    "return_home_mode": "자동차"
+  }
+]
